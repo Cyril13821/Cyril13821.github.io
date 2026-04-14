@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chronique de la Guerre de Sécession</title>
+    <style>
+        /* Style Global - Ambiance Papier Ancien */
+        body {
+            background-color: #d2b48c; /* Couleur terre/sépia */
+            background-image: url('https://www.transparenttextures.com/patterns/parchment.png'); /* Texture papier */
+            color: #2c1e16;
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            border: 2px solid #5d4037;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        /* En-tête style Journal de 1860 */
+        header {
+            text-align: center;
+            border-bottom: 4px double #5d4037;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin: 10px 0;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-family: Georgia, serif;
+        }
+
+        .date-line {
+            display: flex;
+            justify-content: space-between;
+            font-style: italic;
+            font-weight: bold;
+            border-top: 1px solid #5d4037;
+            padding: 5px 0;
+        }
+
+        /* Contenu */
+        .main-article {
+            column-count: 2; /* Effet colonnes de journal */
+            column-gap: 40px;
+            text-align: justify;
+        }
+
+        .main-article h2 {
+            column-span: all;
+            text-align: center;
+            font-variant: small-caps;
+            font-size: 2rem;
+            margin-top: 0;
+        }
+
+        /* Boutons de Navigation */
+        .nav-buttons {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 40px;
+            border-top: 2px solid #5d4037;
+            padding-top: 20px;
+        }
+
+        .btn {
+            background-color: #5d4037;
+            color: #f5f5dc;
+            padding: 12px 25px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: bold;
+            border: 1px solid #2c1e16;
+            transition: all 0.3s ease;
+            margin: 10px;
+        }
+
+        .btn:hover {
+            background-color: #8d6e63;
+            color: #fff;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="date-line">
+            <span>Vol. LXIV... No. 12,543</span>
+            <span>MARDI 14 AVRIL 1861</span>
+            <span>PRIX : DEUX CENTS</span>
+        </div>
+        <h1>La Gazette de la Nation</h1>
+        <hr>
+    </header>
+
+    <section class="main-article">
+        <h2>La Rupture Est Consommée</h2>
+        <p>
+            <strong>CHARLESTON</strong> - Le fracas des canons a résonné sur le Fort Sumter, marquant le début d'un conflit qui déchirera notre nation. Les frères s'opposent aux frères dans une lutte pour l'avenir de l'Union. Le Président Lincoln appelle à la levée de 75 000 volontaires pour restaurer l'ordre et préserver la Constitution.
+        </p>
+        <p>
+            Pendant que le Sud s'organise sous la bannière des États Confédérés, l'industrie du Nord se mobilise à une vitesse sans précédent. Les chemins de fer et le télégraphe deviennent les nouveaux nerfs de la guerre. Le monde entier observe, attendant de voir si la jeune démocratie américaine survivra à ses propres démons.
+        </p>
+    </section>
+
+    <nav class="nav-buttons">
+        <a href="https://steamcommunity.com/groups/6thLACoF" class="btn">Le Groupe Stema de la Compagnie F</a>
+        <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3581147751" class="btn">Notre guide pour mieux comprendre l'artillerie</a>
+        <a href="https://cdn.discordapp.com/attachments/1373695676705280060/1474440163408220182/image.png?ex=69dfba68&is=69de68e8&hm=b6aff260d11f0afcd571d7787f2a6fef38aff40002dadc7d3da9b12a02b907e3&" class="btn">Notre Organigramme de II-Corp</a>
+        <a href="https://discord.gg/msmxxZ2yZY" class="btn">Nous rejoindre</a>
+    </nav>
+
+    <footer>
+        <p>&copy; 1861-1865 Chroniques Historiques - "Une maison divisée contre elle-même ne peut subsister."</p>
+    </footer>
+</div>
+
+</body>
+</html>
